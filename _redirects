@@ -1,0 +1,4 @@
+# Netlify Redirects
+/home    /      301
+/admin   /admin/  200
+/*       /index.html 200

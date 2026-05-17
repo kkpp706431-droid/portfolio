@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kartik Verma | Frontend Developer</title>
+  <link rel="shortcut icon" href="/web-development.png" type="image/x-icon">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{
+      background-image:url(/images/bg.png);
+      background-size:cover;background-position:center;background-repeat:no-repeat;
+      min-height:100vh;width:100%;overflow-x:hidden;
+      font-family:Arial,Helvetica,sans-serif;
+      animation:pageFade 1.2s ease;
+    }
+    @keyframes pageFade{from{opacity:0;}to{opacity:1;}}
+
+    /* NAVBAR */
+    header{width:100%;padding:20px 5%;animation:navDown 1s ease;}
+    @keyframes navDown{from{opacity:0;transform:translateY(-60px);}to{opacity:1;transform:translateY(0);}}
+    #navbarcontainer{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;}
+
+    /* LOGO */
+    #test{width:250px;height:auto;flex-shrink:0;margin:-20px;}
+
+    /* NAV LINKS */
+    #aboutsection{display:flex;align-items:center;justify-content:center;gap:28px;flex-wrap:wrap;flex:1;}
+    .linkpage{position:relative;text-decoration:none;text-transform:capitalize;color:white;font-size:18px;transition:0.3s ease;}
+    .linkpage::after{content:'';position:absolute;left:0;bottom:-6px;width:100%;height:3px;background:linear-gradient(90deg,rgb(93,63,211),rgb(150,120,255));transform:scaleX(0);transform-origin:center;transition:transform 0.3s ease;}
+    .linkpage:hover{color:rgb(150,120,255);transform:translateY(-3px);}
+    .linkpage:hover::after{transform:scaleX(1);}
+
+    /* BUTTON */
+    #hire{width:120px;height:42px;border:none;border-radius:12px;font-size:18px;font-weight:bold;
+      background:linear-gradient(135deg,rgb(93,63,211),rgb(73,48,173));color:white;transition:0.3s ease;
+      box-shadow:0 10px 20px rgba(93,63,211,0.35);cursor:pointer;}
+    #hire:hover{background:linear-gradient(135deg,rgb(110,80,230),rgb(73,48,173));transform:translateY(-4px) scale(1.05);box-shadow:0 15px 30px rgba(93,63,211,0.5);}
+
+    /* MAIN */
+    main{width:100%;padding:50px 5%;}
+
+    /* FRONTEND BADGE */
+    #frontend{margin-bottom:5%;padding:12px 22px;font-size:16px;background:rgba(255,255,255,0.05);
+      backdrop-filter:blur(8px);color:rgb(140,115,240);border:1px solid rgba(148,151,151,0.185);
+      border-radius:50px;margin-top:-60px;position:relative;top:-30px;animation:pulse 2s infinite;cursor:pointer;}
+    @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(93,63,211,0.5);}70%{box-shadow:0 0 0 15px rgba(93,63,211,0);}100%{box-shadow:0 0 0 0 rgba(93,63,211,0);}}
+
+    /* HERO */
+    #hero-section{display:flex;justify-content:space-between;align-items:center;gap:50px;flex-wrap:wrap;}
+    #leftcontent{flex:1;min-width:300px;animation:slideLeft 1.2s ease;}
+    @keyframes slideLeft{from{opacity:0;transform:translateX(-80px);}to{opacity:1;transform:translateX(0);}}
+    #hi{font-size:clamp(30px,5vw,70px);color:rgb(131,109,218);font-family:'Gill Sans',sans-serif;font-weight:bold;line-height:1.2;margin-top:-50px;}
+    #name{color:rgb(73,48,173);text-shadow:0 0 15px rgba(93,63,211,0.4);}
+    #description{color:white;margin-top:15px;line-height:1.3;}
+    #minidescription{color:rgb(180,178,178);margin-top:25px;font-size:18px;line-height:1.7;}
+    #myimage{flex:1;display:flex;justify-content:center;align-items:center;min-width:300px;animation:slideRight 1.2s ease;}
+    @keyframes slideRight{from{opacity:0;transform:translateX(80px);}to{opacity:1;transform:translateX(0);}}
+    #myimg{width:100%;max-width:500px;height:auto;margin-top:-50px;animation:floatImage 4s ease-in-out infinite;filter:drop-shadow(0 20px 30px rgba(93,63,211,0.25));}
+    @keyframes floatImage{0%,100%{transform:translateY(0px);}50%{transform:translateY(-15px);}}
+
+    ::-webkit-scrollbar{width:0;height:0;}
+
+    @media(max-width:768px){
+      #navbarcontainer{flex-direction:column;text-align:center;}
+      #aboutsection{gap:18px;}
+      #test{width:220px;}
+      #hero-section{flex-direction:column-reverse;text-align:center;}
+      #frontend{display:block;margin:auto;margin-bottom:40px;}
+      #minidescription{text-align:center;}
+      #myimg{max-width:350px;}
+      #hire{margin-top:10px;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav id="navbarcontainer">
+      <img id="test" src="/images/kartikfoliologo.png" alt="Kartik Verma Logo">
+      <div id="aboutsection">
+        <a id="home" class="linkpage" href="/">home</a>
+        <a class="linkpage" href="/about/">about</a>
+        <a class="linkpage" href="/skills/">My Skill's</a>
+        <a class="linkpage" href="/contact/">contact</a>
+        <a class="linkpage" href="/social-accounts/">social accounts</a>
+      </div>
+      <button id="hire">Hire Me</button>
+    </nav>
+  </header>
+
+  <main>
+    <button id="frontend">&#9673 frontend developer</button>
+    <section id="hero-section">
+      <div id="leftcontent">
+        <div id="hi">
+          Hi, I'm
+          <span id="name">Kartik Verma</span>
+          <div id="description">I build modern websites <br>that stand out</div>
+        </div>
+        <div id="minidescription">
+          I'm a passionate frontend developer focused on building beautiful, responsive and user-friendly websites.
+        </div>
+      </div>
+      <section id="myimage">
+        <img id="myimg" src="/images/d6989aa6-7807-47e8-b961-eff8683dac53 (1).png" alt="Kartik Verma">
+      </section>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById('hire').addEventListener('click', () => window.location.href='/contact/');
+    document.getElementById('frontend').addEventListener('click', () => alert('Frontend Developer | HTML • CSS • JavaScript'));
+    const myImg = document.getElementById('myimg');
+    document.addEventListener('mousemove', (e) => {
+      let x = (window.innerWidth/2 - e.pageX)/40;
+      let y = (window.innerHeight/2 - e.pageY)/40;
+      myImg.style.transform = `translate(${x}px,${y}px)`;
+    });
+  </script>
+</body>
+</html>
